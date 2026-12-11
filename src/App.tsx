@@ -6,6 +6,8 @@ import {
   ChevronRight, Send, Zap, Workflow
 } from "lucide-react";
 
+const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 type Project = {
   id: string;
   title: string;
@@ -129,7 +131,7 @@ function App() {
           <a href="#about" onClick={closeMenu}>About <sup>02</sup></a>
           <a href="#stack" onClick={closeMenu}>Stack <sup>03</sup></a>
           <a href="#contact" onClick={closeMenu}>Contact <sup>04</sup></a>
-          <a className="nav-resume" href="/Omkar-Kadam-Resume.pdf" target="_blank" rel="noreferrer">Resume <Download size={14}/></a>
+          <a className="nav-resume" href={publicAsset("Omkar-Kadam-Resume.pdf")} target="_blank" rel="noreferrer">Resume <Download size={14}/></a>
         </nav>
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">{menuOpen ? <X/> : <Menu/>}</button>
       </header>
@@ -151,7 +153,7 @@ function App() {
           <aside className="hero-side hero-portrait-side">
             <div className="portrait-frame">
               <span className="portrait-index">OMKAR / 2026</span>
-              <img src="/omkar-portrait.jpeg" alt="Omkar Kadam portrait" />
+              <img src={publicAsset("omkar-portrait.jpeg")} alt="Omkar Kadam portrait" />
               <span className="portrait-stamp">AI <b>✳</b> ML<br/>DEVELOPER</span>
             </div>
             <div className="side-note"><span>01—03</span><p>Curious mind.<br/>Builder's mindset.</p></div>
@@ -205,14 +207,14 @@ function App() {
 
       <section className="about-section" id="about">
         <div className="shell about-layout section-pad">
-          <div className="about-heading"><span className="eyebrow">02 / THE PERSON BEHIND THE BUILDS</span><h2>Not just<br/>making things.<br/><em>Making them<br/>make sense.</em></h2><div className="about-doodle">✳</div><div className="standing-photo-wrap"><img src="/Smiling Man in Sage Shirt.png" alt="Omkar standing in a light shirt, background removed"/><img className="support-robot" src="/support-robot.png" alt="" aria-hidden="true"/><span className="photo-label">OUTSIDE THE CODE</span></div></div>
+          <div className="about-heading"><span className="eyebrow">02 / THE PERSON BEHIND THE BUILDS</span><h2>Not just<br/>making things.<br/><em>Making them<br/>make sense.</em></h2><div className="about-doodle">✳</div><div className="standing-photo-wrap"><img src={publicAsset("Smiling Man in Sage Shirt.png")} alt="Omkar standing in a light shirt, background removed"/><img className="support-robot" src={publicAsset("support-robot.png")} alt="" aria-hidden="true"/><span className="photo-label">OUTSIDE THE CODE</span></div></div>
           <div className="about-copy">
             <div className="about-statement">A little about me<span>.</span></div>
             <p className="about-lead">I'm a B.Tech student in Artificial Intelligence and Machine Learning at Dr. Babasaheb Ambedkar Technological University, Lonere.</p>
             <p>My work spans AI-driven applications, custom text classifiers, and web solutions. I enjoy taking a project end to end — understanding the problem, shaping the experience, and connecting the right models, APIs, and tools behind it.</p>
             <p>I'm especially interested in Generative AI, NLP, computer vision, and building products that make complex technology easier to use.</p>
             <div className="education-card"><div className="edu-icon"><GraduationCap size={20}/></div><div><span>EDUCATION / B.TECH</span><strong>Artificial Intelligence & Machine Learning</strong><small>Dr. Babasaheb Ambedkar Technological University, Lonere</small></div><b>7.20<small>/ 10 CGPA</small></b></div>
-            <a className="inline-link" href="/Omkar-Kadam-Resume.pdf" target="_blank" rel="noreferrer">View my resume <ArrowUpRight size={15}/></a>
+            <a className="inline-link" href={publicAsset("Omkar-Kadam-Resume.pdf")} target="_blank" rel="noreferrer">View my resume <ArrowUpRight size={15}/></a>
           </div>
         </div>
       </section>
