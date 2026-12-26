@@ -1,9 +1,8 @@
 import { useMemo, useState } from "react";
 import {
   ArrowDown, ArrowUpRight, ArrowRight, Github, Linkedin, Mail, Menu, X,
-  Download, Sparkles, BrainCircuit, Code2, Database, Globe2, Layers3,
-  ExternalLink, Command, Check, MapPin, GraduationCap, Award, Terminal,
-  ChevronRight, Send, Zap, Workflow
+  Download, Sparkles, BrainCircuit, Code2, Database,
+  ExternalLink, Command, Check, MapPin, GraduationCap, Award
 } from "lucide-react";
 
 const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
@@ -64,7 +63,7 @@ const projects: Project[] = [
     accent: "blue",
     visual: "copilot",
     repoUrl: "https://github.com/Omkarniwaskadam/Enterpraise-IT-Support-Agentic-RAG-Copilot",
-    liveUrl: "https://enterpraise-it-support-agentic-rag-78nz.onrender.com/"    
+    liveUrl: "https://enterpraise-it-support-agentic-rag-78nz.onrender.com/"
   }
 ];
 
@@ -196,7 +195,7 @@ function App() {
           <span className="filter-count">{filteredProjects.length.toString().padStart(2, "0")} PROJECTS</span>
         </div>
         <div className="project-grid">
-          {filteredProjects.map((project, index) => (
+          {filteredProjects.map((project) => (
             <article className={`project-card ${project.accent}`} key={project.id}>
               <button className="project-open" onClick={() => setSelected(project)} aria-label={`Read about ${project.title}`}>
                 <div className="project-art-wrap"><ProjectArtwork kind={project.visual}/><span className="open-project"><ArrowUpRight size={18}/></span></div>
@@ -270,7 +269,34 @@ function App() {
         <span className="footer-copy">© 2026 OMKAR KADAM <span>•</span> MADE IN BHARAT</span>
       </footer>
 
-      {selected && <div className="modal-backdrop" role="presentation" onClick={() => setSelected(null)}><section className="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onClick={e => e.stopPropagation()}><button className="modal-close" onClick={() => setSelected(null)} aria-label="Close project details"><X/></button><span className="eyebrow">PROJECT FILE / {selected.id}</span><h2 id="modal-title">{selected.title}</h2><span className="modal-type">{selected.type}</span><div className="modal-block"><span>THE PROBLEM SPACE</span><p>{selected.challenge}</p></div><div className="modal-block"><span>WHAT I BUILT</span><p>{selected.build}</p></div><div className="project-tags">{selected.stack.map(s => <span key={s}>{s}</span>)}</div><div className="modal-note">PROJECT OVERVIEW BASED ON CURRENT PORTFOLIO DETAILS <Sparkles size={13}/></div></section></div>}
+      {selected && (
+        <div className="modal-backdrop" role="presentation" onClick={() => setSelected(null)}>
+          <section className="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" onClick={e => e.stopPropagation()}>
+            <button className="modal-close" onClick={() => setSelected(null)} aria-label="Close project details"><X/></button>
+            <span className="eyebrow">PROJECT FILE / {selected.id}</span>
+            <h2 id="modal-title">{selected.title}</h2>
+            <span className="modal-type">{selected.type}</span>
+            <div className="modal-block"><span>THE PROBLEM SPACE</span><p>{selected.challenge}</p></div>
+            <div className="modal-block"><span>WHAT I BUILT</span><p>{selected.build}</p></div>
+            <div className="project-tags">{selected.stack.map(s => <span key={s}>{s}</span>)}</div>
+            {(selected.repoUrl || selected.liveUrl) && (
+              <div className="modal-links" style={{ display: "flex", gap: "16px", marginTop: "20px", flexWrap: "wrap" }}>
+                {selected.repoUrl && (
+                  <a className="inline-link" href={selected.repoUrl} target="_blank" rel="noreferrer">
+                    <Github size={15} /> View Code <ArrowUpRight size={14} />
+                  </a>
+                )}
+                {selected.liveUrl && (
+                  <a className="inline-link" href={selected.liveUrl} target="_blank" rel="noreferrer">
+                    <ExternalLink size={15} /> Live Demo <ArrowUpRight size={14} />
+                  </a>
+                )}
+              </div>
+            )}
+            <div className="modal-note">PROJECT OVERVIEW BASED ON CURRENT PORTFOLIO DETAILS <Sparkles size={13}/></div>
+          </section>
+        </div>
+      )}
       {commandOpen && <div className="command-hint" onClick={() => setCommandOpen(false)}><span>QUICK NAVIGATION</span><button onClick={() => {setCommandOpen(false); document.querySelector("#work")?.scrollIntoView({behavior:"smooth"});}}>Explore projects <ArrowRight size={14}/></button><button onClick={() => {setCommandOpen(false); document.querySelector("#contact")?.scrollIntoView({behavior:"smooth"});}}>Contact <ArrowRight size={14}/></button></div>}
       <button className="command-button" aria-label="Quick navigation" onClick={() => setCommandOpen(!commandOpen)}><Command size={17}/></button>
     </main>
