@@ -46,7 +46,7 @@
 @media(max-width:650px){.hero-meta,.filter-bar{flex-wrap:wrap;gap:8px}.terminal-lines{padding:14px 16px;line-height:2}.duo-scene{height:340px}.duo-arch{height:280px}.duo-person{height:320px}.duo-robot{height:165px}.duo-bubble{bottom:180px}.duo-star{top:20px;font-size:34px}}
 /* Hand resting on the robot: fixed pixel positions keep the two images aligned */
 .duo-scene{width:400px;max-width:none}
-.duo-robot{left:52px;width:143px;height:205px}
+.duo-robot{left:52px;width:143px;height:175px}
 .duo-bubble{left:18px;bottom:215px}
 .duo-label{right:-24px;bottom:12px}
 @media(max-width:900px){.duo-scene{zoom:.8}}
