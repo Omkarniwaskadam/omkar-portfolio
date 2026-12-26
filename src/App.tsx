@@ -19,6 +19,8 @@ type Project = {
   category: "AI / GENAI" | "PRODUCT" | "ENGINEERING";
   accent: string;
   visual: "lifeguard" | "localbiz" | "copilot";
+  repoUrl?: string;
+  liveUrl?: string;
 };
 
 const projects: Project[] = [
@@ -32,7 +34,9 @@ const projects: Project[] = [
     stack: ["Python", "Gemini API", "AI Application"],
     category: "AI / GENAI",
     accent: "coral",
-    visual: "lifeguard"
+    visual: "lifeguard",
+    repoUrl: "https://github.com/Omkarniwaskadam/lifeguard-ai",
+    liveUrl: "https://lifeguard-ai-p99l.onrender.com/"
   },
   {
     id: "02",
@@ -44,7 +48,9 @@ const projects: Project[] = [
     stack: ["AI Integration", "Web Development", "Discovery"],
     category: "PRODUCT",
     accent: "lime",
-    visual: "localbiz"
+    visual: "localbiz",
+    repoUrl: "https://github.com/Omkarniwaskadam/localbiz-hub",
+    liveUrl: ""
   },
   {
     id: "03",
@@ -56,7 +62,9 @@ const projects: Project[] = [
     stack: ["LangGraph", "FastAPI", "Pinecone", "Groq", "Tavily", "HTML / CSS / JS"],
     category: "AI / GENAI",
     accent: "blue",
-    visual: "copilot"
+    visual: "copilot",
+    repoUrl: "https://github.com/Omkarniwaskadam/Enterpraise-IT-Support-Agentic-RAG-Copilot",
+    liveUrl: "https://enterpraise-it-support-agentic-rag-78nz.onrender.com/"    
   }
 ];
 
