@@ -47,7 +47,7 @@
 /* Hand resting on the robot: fixed pixel positions keep the two images aligned */
 .duo-scene{width:400px;max-width:none}
 .duo-person{left:120px;right:auto;width:230px;height:400px;z-index:3}
-.duo-robot{left:40px;width:160px;height:130px;z-index:2;animation:none}
+.duo-robot{left:40px;width:160px;height:150px;z-index:2;animation:none}
 .duo-bubble{left:8px;bottom:240px}
 @media(max-width:900px){.duo-scene{zoom:.8}}
 @media(max-width:650px){.duo-scene{height:420px;zoom:.86}.duo-arch{height:350px}.duo-person{height:390px}.duo-robot{height:235px}.duo-bubble{bottom:236px}}
