@@ -214,7 +214,7 @@ function App() {
 
       <section className="about-section" id="about">
         <div className="shell about-layout section-pad">
-          <div className="about-heading"><span className="eyebrow">02 / THE PERSON BEHIND THE BUILDS</span><h2>Not just<br/>making things.<br/><em>Making them<br/>make sense.</em></h2><div className="about-doodle">✳</div><div className="standing-photo-wrap"><img src={publicAsset("Smiling Man in Sage Shirt.png")} alt="Omkar standing in a light shirt, background removed"/><img className="support-robot" src={publicAsset("support-robot.png")} alt="" aria-hidden="true"/><span className="photo-label">OUTSIDE THE CODE</span></div></div>
+          <div className="about-heading"><span className="eyebrow">02 / THE PERSON BEHIND THE BUILDS</span><h2>Not just<br/>making things.<br/><em>Making them<br/>make sense.</em></h2><div className="duo-scene"><div className="duo-arch" aria-hidden="true"/><span className="duo-star" aria-hidden="true">✳</span><img className="duo-person" src={publicAsset("Smiling Man in Sage Shirt.png")} alt="Omkar standing in a light shirt"/><img className="duo-robot" src={publicAsset("support-robot.png")} alt="" aria-hidden="true"/><span className="duo-bubble">Let's build!</span><span className="duo-label">OUTSIDE THE CODE</span></div></div>
           <div className="about-copy">
             <div className="about-statement">A little about me<span>.</span></div>
             <p className="about-lead">I'm a B.Tech student in Artificial Intelligence and Machine Learning at Dr. Babasaheb Ambedkar Technological University, Lonere.</p>
