@@ -46,8 +46,8 @@
 @media(max-width:650px){.hero-meta,.filter-bar{flex-wrap:wrap;gap:8px}.terminal-lines{padding:14px 16px;line-height:2}.duo-scene{height:340px}.duo-arch{height:280px}.duo-person{height:320px}.duo-robot{height:165px}.duo-bubble{bottom:180px}.duo-star{top:20px;font-size:34px}}
 /* Hand resting on the robot: fixed pixel positions keep the two images aligned */
 .duo-scene{width:400px;max-width:none}
-.duo-person{left:130px;right:auto;width:230px;height:390px;z-index:3}
-.duo-robot{left:72px;width:164px;height:235px;z-index:2;animation:none}
-.duo-bubble{left:8px;bottom:240px}
+.duo-robot{left:52px;width:143px;height:205px}
+.duo-bubble{left:18px;bottom:215px}
+.duo-label{right:-24px;bottom:12px}
 @media(max-width:900px){.duo-scene{zoom:.8}}
 @media(max-width:650px){.duo-scene{height:420px;zoom:.86}.duo-arch{height:350px}.duo-person{height:390px}.duo-robot{height:235px}.duo-bubble{bottom:236px}}
