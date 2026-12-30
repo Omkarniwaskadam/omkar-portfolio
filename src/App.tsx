@@ -4,6 +4,7 @@ import {
   Download, Sparkles, BrainCircuit, Code2, Database,
   ExternalLink, Command, Check, MapPin, GraduationCap, Award
 } from "lucide-react";
+import RadioSide from "./RadioSide";
 
 const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
 
@@ -157,15 +158,7 @@ function App() {
               <a className="round-link" href="#work" aria-label="Explore selected work"><ArrowDown size={21}/></a>
             </div>
           </div>
-          <aside className="hero-side hero-portrait-side">
-            <div className="portrait-frame">
-              <span className="portrait-index">OMKAR / 2026</span>
-              <img src={publicAsset("omkar-portrait.jpeg")} alt="Omkar Kadam portrait" />
-              <span className="portrait-stamp">AI <b>✳</b> ML<br/>DEVELOPER</span>
-            </div>
-            <div className="side-note"><span>01—03</span><p>Curious mind.<br/>Builder's mindset.</p></div>
-            <span className="portrait-orbit-mark">✳</span>
-          </aside>
+          <RadioSide />
         </div>
         <div className="hero-bottomline">
           <span>SCROLL TO EXPLORE <ArrowDown size={13}/></span>
